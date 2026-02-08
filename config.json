@@ -1,0 +1,67 @@
+{
+  "defaultMaxRoll": 1000,
+  "responses": {
+    "standard": [
+      "🎲 Rolling the dice of destiny...",
+      "🎰 Lady Luck is watching...",
+      "⚡ The fates have spoken!",
+      "🔮 The numbers align...",
+      "💀 Death looms closer...",
+      "🎯 Taking your shot!",
+      "🌟 Stars align for this roll...",
+      "⚔️ A brave roll indeed!",
+      "🎪 Round and round it goes...",
+      "🃏 Fortune favors the bold!"
+    ],
+    "close_call": [
+      "😰 That was TOO close!",
+      "💦 Sweating bullets, huh?",
+      "😅 You barely dodged death!",
+      "🤯 My heart can't take this!",
+      "😱 So close to the edge!",
+      "🥵 Talk about cutting it close!",
+      "😬 Phew! That was sketchy!",
+      "🎢 What a rollercoaster!"
+    ],
+    "high_roll": [
+      "🚀 To the moon!",
+      "🔥 Hot streak!",
+      "💎 Diamond roll!",
+      "👑 Living dangerously!",
+      "🎊 Still in the game!",
+      "✨ Safe... for now!",
+      "💪 Strong roll!",
+      "🌈 Riding high!"
+    ],
+    "medium_roll": [
+      "😐 Mediocre...",
+      "🤷 Could be worse!",
+      "📉 Trending downward...",
+      "⚖️ Perfectly balanced?",
+      "🎭 The tension builds...",
+      "🌊 Riding the wave...",
+      "🎲 Middle of the road!",
+      "🤔 Interesting..."
+    ],
+    "low_roll": [
+      "😨 Danger zone!",
+      "💀 Death is near...",
+      "⚠️ Red alert!",
+      "🩸 The walls are closing in!",
+      "☠️ The reaper approaches...",
+      "😰 This isn't looking good!",
+      "🚨 Abort! Abort!",
+      "😬 Yikes..."
+    ],
+    "loss": [
+      "💀 **DEATH AWAITS!** 💀",
+      "☠️ **THE REAPER HAS CLAIMED YOU!** ☠️",
+      "⚰️ **REST IN PIECES!** ⚰️",
+      "🪦 **GAME OVER!** 🪦",
+      "💀 **YOU HAVE MET YOUR DOOM!** 💀",
+      "☠️ **DEATH ROLLS FOR NO ONE!** ☠️",
+      "⚰️ **THE CURSE IS REAL!** ⚰️",
+      "🪦 **BETTER LUCK IN THE AFTERLIFE!** 🪦"
+    ]
+  }
+}
